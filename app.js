@@ -68,7 +68,7 @@ function renderExperience() {
             <ul class="experience-list">
               ${item.bullets.map((bullet) => `<li>${bullet}</li>`).join("")}
             </ul>
-            <div class="stack-list timeline-stack">
+            <div style="margin-top:20px" class="stack-list timeline-stack">
               ${item.stack.map((stackItem) => `<span>${stackItem}</span>`).join("")}
             </div>
           </div>
@@ -87,6 +87,11 @@ function renderProjects() {
         project.liveUrl &&
           `<a href="${project.liveUrl}" class="text-link" target="_blank" rel="noreferrer">
     Live Demo ${icon("arrow-up-right")}
+  </a>`,
+
+        project?.repositories?.repo &&
+          `<a href="${project?.repositories?.repo}" class="text-link" target="_blank" rel="noreferrer">
+    Repo ${icon("github")}
   </a>`,
 
         project.repositories?.frontend &&

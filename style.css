@@ -325,7 +325,10 @@ a {
   width: 100%;
   max-width: none;
   margin-inline: 0;
-  padding-inline: max(16px, calc((100vw - min(calc(100vw - 32px), var(--max-width))) / 2));
+  padding-inline: max(
+    16px,
+    calc((100vw - min(calc(100vw - 32px), var(--max-width))) / 2)
+  );
 }
 
 .hero::before {
@@ -1796,7 +1799,12 @@ main > * {
   height: 1px;
   content: "";
   pointer-events: none;
-  background: linear-gradient(90deg, transparent, var(--slash-line), transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--slash-line),
+    transparent
+  );
   transform: rotate(-9deg);
   opacity: 0.22;
 }
